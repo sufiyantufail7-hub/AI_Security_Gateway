@@ -44,6 +44,8 @@ async def chat(request:ChatRequest):
     detector.detect_injection(request.prompt)
     #Layer 3 Masking
     safe_prompt = masker.mask(request.prompt)
+    print(f"Original prompt: {request.prompt}")
+    print(f"Masked prompt: {safe_prompt}")
     #Layer 4 AI call
     response_text = ai_platform.chat(safe_prompt)
     return ChatResponse(response=response_text)
