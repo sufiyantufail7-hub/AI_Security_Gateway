@@ -1,0 +1,15 @@
+thresholds:
+  rule_block: 0.7
+  semantic_block: 0.72
+  final_block: 0.75
+  final_mask: 0.2
+  pii_weight: 0.15
+  secret_weight: 0.2
+
+rate_limit:
+  max_requests: 3
+  window_seconds: 60
+
+language:
+  supported: ["en", "ur", "ko"]
+  translate_to: "en"

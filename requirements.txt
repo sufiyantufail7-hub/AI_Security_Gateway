@@ -1,5 +1,15 @@
 fastapi
 uvicorn
+python-dotenv
 pydantic
 google-genai
-presidio
+presidio-analyzer
+presidio-anonymizer
+spacy
+sentence-transformers
+langdetect
+deep-translator
+PyYAML
+scikit-learn
+pandas
+requests

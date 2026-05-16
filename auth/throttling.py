@@ -8,6 +8,7 @@ GLOBAL_TIME_WINDOW_SECONDS = 60
 
 user_requests = {}
 
+
 def apply_rate_limit(user_id : str)->bool:
     current_time = time.time()
     rate_limit = GLOBAL_RATE_LIMIT
